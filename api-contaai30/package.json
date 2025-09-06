@@ -1,0 +1,21 @@
+{
+  "name": "api-contaai30",
+  "version": "1.0.0",
+  "description": "API para o app ContaAí 30",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "knex migrate:latest --knexfile src/database/config.js",
+    "seed": "knex seed:run --knexfile src/database/config.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "knex": "^3.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
