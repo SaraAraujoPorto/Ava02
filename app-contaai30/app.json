@@ -1,0 +1,36 @@
+// ==============================================
+// CONTAAI 30 - CONFIGURAÇÕES DO EXPO
+// ava02/app-contaai30/app.json
+// ==============================================
+
+{
+  "expo": {
+    "name": "ContaAí 30",
+    "slug": "contaai30",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4CAF50"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4CAF50"
+      },
+      "package": "com.curionopolis.contaai30"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

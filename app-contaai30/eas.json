@@ -1,0 +1,27 @@
+### **Configuração para Build**
+```json
+// ==============================================
+// CONTAAI 30 - CONFIGURAÇÃO PARA BUILD DO APK
+// ava02/app-contaai30/eas.json
+// ==============================================
+
+{
+  "cli": {
+    "version": ">= 5.9.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {}
+  },
+  "submit": {
+    "production": {}
+  }
+}
